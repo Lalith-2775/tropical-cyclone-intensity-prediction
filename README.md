@@ -11,9 +11,9 @@ Raw Images → Gaussian Filter → CapsNet (Feature Extraction) → GridSearchCV
 ## Results
 | Metric | Our Model | Paper (BBN) |
 |--------|-----------|-------------|
-| RMSE   | ~10.85 knots | 5.89 knots |
-| MAE    | ~8.09 knots  | 3.94 knots |
-| R²     | 0.826        | —          |
+| RMSE   | ~6.2744 knots | 5.89 knots |
+| MAE    | ~4.25 knots  | 3.94 knots |
+| R²     | 0.9500      | —          |
 
 ## Dataset
 - **TCIR Dataset** — INSAT-3D Infrared Cyclone Images (2013–2021)
@@ -57,6 +57,6 @@ Python, TensorFlow, CapsNet, SVR, GridSearchCV, scipy, scikit-learn, NumPy, Matp
 
 ## Team
 - Kappala Lalith Kumar
-- Satheesh
-- Hari Tejs
+- Pokuru Satheesh
+- Napa Hari Teja
 - Guide: Rajesh
